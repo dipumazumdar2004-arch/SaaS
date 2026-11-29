@@ -100,10 +100,12 @@ export const SITE_BRAND = {
   officeHours: 'Monday – Friday, 9:00 AM – 6:00 PM PT',
 };
 
+const ASSET_BASE = import.meta.env.BASE_URL;
+
 export const HERO_MEDIA = {
-  workspaceImage: '/src/assets/images/hero_saas_workspace_1795970420265.jpg',
+  workspaceImage: `${ASSET_BASE}src/assets/images/hero_saas_workspace_1795970420265.jpg`,
   workspaceAlt: 'Modern software operations team working in a sunlit minimalist glass studio',
-  teamImage: '/src/assets/images/about_team_collaboration_1795970420833.jpg',
+  teamImage: `${ASSET_BASE}src/assets/images/about_team_collaboration_1795970420833.jpg`,
   teamAlt: 'Product designers and engineers reviewing workflow wireframes around a wooden table',
 };
 
@@ -275,7 +277,7 @@ export const PLACEHOLDER_TESTIMONIALS: TestimonialItem[] = [
     name: 'Elena Rostova (Placeholder)',
     role: 'Director of Operations',
     company: 'Northwind Logistics (Sample Company)',
-    avatarPath: '/src/assets/images/avatar_placeholder_1_1795970420800.jpg',
+    avatarPath: `${ASSET_BASE}src/assets/images/avatar_placeholder_1_1795970420800.jpg`,
     isPlaceholder: true,
   },
   {
@@ -285,7 +287,7 @@ export const PLACEHOLDER_TESTIMONIALS: TestimonialItem[] = [
     name: 'Marcus Vance (Placeholder)',
     role: 'VP of Engineering',
     company: 'Fieldstone Systems (Sample Company)',
-    avatarPath: '/src/assets/images/avatar_placeholder_2_1795970421799.jpg',
+    avatarPath: `${ASSET_BASE}src/assets/images/avatar_placeholder_2_1795970421799.jpg`,
     isPlaceholder: true,
   },
   {
@@ -295,7 +297,7 @@ export const PLACEHOLDER_TESTIMONIALS: TestimonialItem[] = [
     name: 'Priya Nair (Placeholder)',
     role: 'Head of Customer Delivery',
     company: 'Harborview Software (Sample Company)',
-    avatarPath: '/src/assets/images/avatar_placeholder_3_1795970422499.jpg',
+    avatarPath: `${ASSET_BASE}src/assets/images/avatar_placeholder_3_1795970422499.jpg`,
     isPlaceholder: true,
   },
 ];
@@ -459,21 +461,21 @@ export const TEAM_MEMBERS: TeamMember[] = [
     name: 'Elena Rostova (Placeholder)',
     role: 'Co-Founder & Chief Executive Officer',
     bio: 'Placeholder bio: Previously led internal operations tooling and cross-functional delivery programs for distributed software organizations.',
-    avatarPath: '/src/assets/images/avatar_placeholder_1_1795970420800.jpg',
+    avatarPath: `${ASSET_BASE}src/assets/images/avatar_placeholder_1_1795970420800.jpg`,
   },
   {
     id: 'tm-2',
     name: 'Marcus Vance (Placeholder)',
     role: 'Co-Founder & Head of Engineering',
     bio: 'Placeholder bio: Focused on reliable workflow state machines, accessible web interfaces, and maintainable enterprise software architecture.',
-    avatarPath: '/src/assets/images/avatar_placeholder_2_1795970421799.jpg',
+    avatarPath: `${ASSET_BASE}src/assets/images/avatar_placeholder_2_1795970421799.jpg`,
   },
   {
     id: 'tm-3',
     name: 'Priya Nair (Placeholder)',
     role: 'Head of Product Design',
     bio: 'Placeholder bio: Designs calm, keyboard-friendly enterprise tools that turn complex operational handoffs into clear daily routines.',
-    avatarPath: '/src/assets/images/avatar_placeholder_3_1795970422499.jpg',
+    avatarPath: `${ASSET_BASE}src/assets/images/avatar_placeholder_3_1795970422499.jpg`,
   },
 ];
 
