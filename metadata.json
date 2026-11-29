@@ -1,0 +1,6 @@
+{
+  "name": "Kestrel — Operational Workflow SaaS",
+  "description": "Kestrel is a modern B2B SaaS platform for workflow coordination, structured approvals, and team delivery tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
